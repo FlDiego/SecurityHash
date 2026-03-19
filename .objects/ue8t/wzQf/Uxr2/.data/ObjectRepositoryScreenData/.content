@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="VHUkU02FT0e2xrqiDSnMSg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1056" BrowserType="Edge" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAABGdBTUEAAYagMeiWXwAAATZJREFUSEvtk1kNhEAQBVcXAjCAAARgAAEYQAD/GEAABhCAAAwggE2RNHlzkN0sR/aDSiYhc3T19DSv5WZe/sTVPMLT+S/hNE3LMAzrmOfZX/6JqBBBnudLkiTOqKoqEDdNs61/QyDsui4Q6SARlR4SUkINzE0BAbezNSTGIWFd1+vBNE2D0kFRFFsyhgo5Qwz2keA4js55cIT2bmVZ6vQGFfATUaH/7iTuSx1hrGSfUCGJkhCJZVkWVANOFept2rbd5knAiAp5hxh60NhrGhrO5q35wBHGmkJhnXehIYxDQv0H+VY0wJ5QK6CxdksK2mnciID6DzL0rVSoiVi1aB4lENJlfnvr8G+uQoJz1jqU0fe9sz8QGgQmYzK1m8aahn22h3V+DZP7ycGu8Coe4ek8wtO5XfgGVocJtnI2RaYAAAAASUVORK5CYII=" Selector="&lt;html app='msedge.exe' title='SHA-1 Hash Generator Online Tool' /&gt;" Url="https://codebeautify.org/sha1-hash-generator" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="45a39ee0454ff78b0fab7eef344eac5c.jpg" xmlns="">06F_3l6Wk1EOppeOKgpNmBA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

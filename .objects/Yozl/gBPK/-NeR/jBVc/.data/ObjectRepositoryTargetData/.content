@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MGnXUGN_LEGeMEUuPXN6uA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="convertstring.com/es/Hash/SHA1" CVScreenId="0694d1a3-805e-41a4-bcaa-a51faadc60eb" CvElementArea="486, 621, 123, 27" CvTextArea="498, 628, 100, 11" CvTextArgument="Generar SHA1 Hash!" CvType="Button" DesignTimeRectangle="488, 623, 120, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='submit' tag='BUTTON' /&gt;" Guid="13dd0f95-3971-44f5-b671-e756577f7a63" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 Hash - Online SHA1 Hash Generador' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d3b5d7802857bb543b6b75d202651a1d.png" xmlns="">0q2EOWeq-VEykaS1FpxstuQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

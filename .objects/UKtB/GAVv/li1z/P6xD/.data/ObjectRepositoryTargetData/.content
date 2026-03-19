@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7Aw71obBbUCRFR_JMs2fow" Reference="wI90FjD1GkC18rJORg-6ZQ/P6xDI_OtD0mvnOLW6giijg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/update/109002157" CVScreenId="2d487f9f-eccf-4c94-ae87-e0b9e758e521" CvElementArea="401, 163, 42, 34" CvTextArea="410, 173, 22, 13" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="402, 164, 39, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='acme-test.uipath.com*' role='dialog' /&gt; &lt;ctrl name='OK' role='push button' /&gt;" Guid="f2a9f12d-4964-4cca-ac0a-4c6fce54fdb5" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Nova US - Microsoft​ Edge' /&gt;" SearchSteps="CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d3e07d23653b322ec3b5672c48c7c628.png" xmlns="">0i5hKRo346Equ1SsrioY4yg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

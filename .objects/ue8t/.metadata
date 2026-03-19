@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge SHA-1 Hash Generator Online Tool",
+  "Type": "App",
+  "Id": "ue8tILwhf0uPAD27dVdv9A",
+  "Reference": "wI90FjD1GkC18rJORg-6ZQ/ue8tILwhf0uPAD27dVdv9A",
+  "Created": "2026-02-13T23:37:39.7470547Z",
+  "Updated": "2026-02-13T23:37:39.7470547Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

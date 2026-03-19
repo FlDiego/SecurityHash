@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KE2Z1PsXxUW5q8onKzNV7g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="convertstring.com/es/Hash/SHA1" CVScreenId="5a6c1cd7-85f9-431d-9520-de3d180e6ef4" CvElementArea="581, 673, 483, 220" CvType="InputBox" DesignTimeRectangle="584, 676, 480, 218" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='output' tag='TEXTAREA' type='' class='span12' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="89e6d4b5-846a-491f-8e4d-6304d984bfcd" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 Hash - Online SHA1 Hash Generador' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5a6c1cd7-85f9-431d-9520-de3d180e6ef4" CvTextArea="583, 654, 268, 16" CvTextArgument="Copia el mensaje SHA1 digerir desde aqui." CvType="Text" DesignTimeRectangle="584, 654, 480, 15" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='H4' class='' aaname='Copia el mensaje SHA1 digerir desde aquí.' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Copia el mensaje SHA1 digerir desde aquí.' /&gt;" Guid="28c28197-72e9-4314-8d84-479910345829" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8eb77bf272fb13711e71829acb72736b.png" xmlns="">0TqgL5hzPCUaX7YBiL0a6Sw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

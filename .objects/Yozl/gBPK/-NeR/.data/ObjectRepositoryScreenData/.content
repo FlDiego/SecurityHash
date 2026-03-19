@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="GFS18Itgc0SbHMIzqaEkkg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1056" BrowserType="Edge" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFcSURBVDhPjZMhT8NQFIWnUIBBzZC51U2hwAyBmADRiQnEBP9hCQLEkjaBhCXLmkIzUxIUQW2kyRBFTaEwMyTwE6hrUnHIeeQ27aMdFafivXu/d++5tzUANSoIAjiOU0mMlTz14aEcVJXkqJf1y6xa1z007W5hDHPXvr53c4rn1QyGbRbGMLcUsD/u4+VjgflqjqZtojE8Rv2ik4stBbSdM4SfIRYKMMPT+yMe3u4xXd5i5/xIxSdJsuG6blwIoA7G/RRgWF00hieYLu8wCUfYHLQRRdGu7/tfpQCKHrAFw/r1oH7ZweR1hK3BYTFAyqNoXOuqp5Q1UWLiON72PO87BZBKOl9RAMtUr7MKvTJRzkT2xf7YJ/tl3+yfPtAPPfkPgGJ5dJqO03kBcCKczL8AirPmzDl7tsBd4E7oySmgbJVpHLdwnQdqlYWkX3L/+R/o5yLJydF4WEXZqn8A3gjOn5OmkfAAAAAASUVORK5CYII=" Selector="&lt;html app='msedge.exe' title='SHA1 Hash - Online SHA1 Hash Generador' /&gt;" Url="https://www.convertstring.com/es/Hash/SHA1" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="e4ad93322c7e6e55042e8d60e327509f.jpg" xmlns="">0Ojx9A-czdEW4ALZ80qMw6g</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

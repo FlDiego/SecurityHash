@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Opciones de entrada",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "sRao9pgAIkGzIvtEin-s9w",
+  "Reference": "wI90FjD1GkC18rJORg-6ZQ/sRao9pgAIkGzIvtEin-s9w",
+  "ParentRef": "wI90FjD1GkC18rJORg-6ZQ/-NeRXY8URECHMYzxYyDnAQ",
+  "Created": "2026-02-13T21:56:02.9548354Z",
+  "Updated": "2026-02-13T21:56:02.9548354Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

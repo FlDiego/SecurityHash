@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="LQa6HVwEzEuSwITWF_WKgg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/update/109002157" CVScreenId="4ee716fe-d6e8-404b-8af9-d999d3f0e859" CvElementArea="42, 389, 167, 28" CvType="InputBox" DesignTimeRectangle="192, 401, 6, 3" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='caret' tag='SPAN' /&gt;" Guid="d88ab4ab-98af-4b2d-bd8b-2e204ddd5d27" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='WI-Update' title='ACME System 1' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e22880173be0160a0466f62d0ffbfe1d.png" xmlns="">06jWZphRwWEywAM8irtNHiQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

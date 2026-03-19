@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ecSnO07WJkyJ3wRmGxPbIQ" Reference="wI90FjD1GkC18rJORg-6ZQ/UuKGBTq_20O-xm8EH4Ru3w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="convertstring.com/es/Hash/SHA1" CVScreenId="a0f71678-9f09-49a2-acf3-587b534fc519" CvElementArea="128, 394, 480, 220" CvType="InputBox" DesignTimeRectangle="584, 398, 480, 218" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='input' tag='TEXTAREA' type='' class='span12' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="24f2a136-0395-4e3c-99c6-94c21b3036c2" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 Hash - Online SHA1 Hash Generador' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="26bf40249771ceb0276926b8e302b8a9.png" xmlns="">0XA6DHHCkgkanu09ErENTjg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Copia el mensaje SHA1 d…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "7td6NVdWAUKxmLek-gj8GA",
+  "Reference": "wI90FjD1GkC18rJORg-6ZQ/7td6NVdWAUKxmLek-gj8GA",
+  "ParentRef": "wI90FjD1GkC18rJORg-6ZQ/-NeRXY8URECHMYzxYyDnAQ",
+  "Created": "2026-02-13T20:13:37.2414966Z",
+  "Updated": "2026-02-13T20:13:37.2414966Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

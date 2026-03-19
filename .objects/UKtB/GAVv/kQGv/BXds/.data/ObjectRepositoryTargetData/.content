@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="84mubwwezUGpydwanM5E7Q" Reference="wI90FjD1GkC18rJORg-6ZQ/BXdsOOWvcEmhBSdXY7q6Qw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/109002157" DesignTimeRectangle="141, 417, 279, 45" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' innertext='Client ID: *Client Name: *Client Country: *' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='P' innertext='*Client ID:*Client Name:*Client Country:*' /&gt;" Guid="01c1e718-913f-444d-ab67-e0901cb9409c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
